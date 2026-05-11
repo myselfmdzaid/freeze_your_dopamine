@@ -1,0 +1,11 @@
+{
+  "name": "Freeze Your Dopamine",
+  "description": "A productivity and self-improvement app that helps users control dopamine by forcing them into a focused 'freeze' state with animations, quotes, and mental discipline training.",
+  "requestFramePermissions": [
+    "vibration"
+  ],
+  "majorCapabilities": [
+    "productivity",
+    "mental-discipline"
+  ]
+}
